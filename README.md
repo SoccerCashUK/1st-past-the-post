@@ -64,4 +64,4 @@ Questions or ideas? Message us on the site or on [Telegram](https://t.me/firstpa
 
 *18+ only. Please gamble responsibly. Help and advice at [www.begambleaware.org](https://www.begambleaware.org).*
 
-<sub>Keywords: free horse racing tips, UK horse racing picks, daily racing selections, British racing ratings, Betfair value bets, each way tips, best bets today</sub>
+<sub>Keywords: free horse racing tips, UK horse racing picks, daily racing selections, British racing ratings, Betfair value bets, each way tips, best bets today.</sub>
